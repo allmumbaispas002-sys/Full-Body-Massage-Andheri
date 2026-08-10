@@ -4,7 +4,36 @@ import { CheckCircle2, Clock, Gift, MapPin, Phone, ShieldCheck, Sparkles, Star }
 import { ContactForm } from "./components/ContactForm";
 import { QuickCtaStrip, SiteFooter, SiteHeader, StickyCta } from "./components/SiteChrome";
 import { WhatsAppIcon } from "./components/WhatsAppIcon";
-import { allKeywords, directionHref, phoneHref, primaryPhone, primaryWhatsapp, site, siteUrl, whatsappHref } from "./lib/site";
+import { directionHref, phoneHref, primaryPhone, primaryWhatsapp, site, siteUrl, whatsappHref } from "./lib/site";
+
+const homeSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: site.faqs.map((faq, idx) => ({
+      "@type": "Question",
+      position: idx + 1,
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: site.seo.home.title,
+    description: site.seo.home.description,
+    url: siteUrl,
+    inLanguage: "en-IN",
+    hasPart: site.services.map((svc) => ({
+      "@type": "Service",
+      name: svc.name,
+      url: `${siteUrl}/services/${svc.slug}`,
+    })),
+  },
+];
 
 const heroImage = site.gallery[0];
 const previewGallery = site.gallery.slice(0, 18);
@@ -45,20 +74,10 @@ function JsonLd() {
     }))
   };
 
-  const faq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: site.faqs.map((item) => ({
-      "@type": "Question",
-      name: item.question,
-      acceptedAnswer: { "@type": "Answer", text: item.answer }
-    }))
-  };
-
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />
     </>
   );
 }
@@ -149,7 +168,6 @@ export default function Home() {
               <div className="service-body">
                 <h3>{service.name}</h3>
                 <p>{service.shortDescription}</p>
-                <div className="service-meta"><span>{service.duration}</span><strong>{service.price}</strong></div>
                 <div className="mini-keywords">
                   {service.keywords.slice(0, 3).map((keyword) => <span key={keyword}>{keyword}</span>)}
                 </div>
@@ -255,6 +273,35 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section" id="serving-areas">
+        <div className="section-head">
+          <div>
+            <p className="eyebrow"><MapPin size={18} /> Serving Nearby Areas</p>
+            <h2>Spa And Massage Services Near These Sakinaka Andheri Locations</h2>
+            <p style={{ marginTop: 10, maxWidth: 780, color: "#0c0c0cff", lineHeight: 1.8 }}>
+              {site.business.businessName} on Saki Vihar Road inside Pranik Chambers serves clients travelling from every part of Andheri East and the extended Mumbai suburbs.
+              Below are the most popular catchment areas where we receive the maximum same-day booking requests
+              for full body massage, deep tissue, thai massage, couple spa, jacuzzi, aromatherapy and signature wellness packages.
+            </p>
+          </div>
+        </div>
+        <div className="benefit-grid">
+          {site.nearbyAreas.map((area) => (
+            <article className="benefit" key={area.slug}>
+              <strong style={{ display: "block", marginBottom: 6 }}>{area.name}</strong>
+              <span style={{ fontSize: 14, opacity: 0.85, lineHeight: 1.6 }}>
+                Spa near {area.name} • Massage near {area.name} • Body massage in {area.name} • Couple spa near {area.name} • Full body massage near {area.name}.
+              </span>
+            </article>
+          ))}
+        </div>
+        <div style={{ marginTop: 26 }} className="seo-text">
+          Sakinaka, Andheri East remains one of Mumbai's busiest commercial and transit neighbourhoods because it sits between the Blue Line and Red Line of the Mumbai Metro, close to the Western Express Highway, Mumbai International Airport, BKC, MIDC Andheri, SEEPZ and Powai.
+          {site.business.businessName} located inside Pranik Chambers on Saki Vihar Road is easily reachable from Sakinaka Metro Station, Marol Naka, Asalpha Metro, Powai lake, Chakala, JB Nagar, MIDC Andheri, Airport Road Metro, 90 Feet Road Khairani Road, Times Square Andheri, Saki Naka junction, Andheri railway station, Santacruz East, Vile Parle East, Kalina, Kurla West, Chembur, Ghatkopar and Vikhroli.
+          If you are searching for best spa near Andheri East, top body massage centre near Sakinaka Metro, couples spa packages in Andheri East or hygienic professional wellness spa near Mumbai airport, our team provides certified therapists, private AC rooms, shower facility and same-day appointments for men, women and couples.
+        </div>
+      </section>
+
       <section className="section" id="faq">
         <div className="section-head"><div><p className="eyebrow"><CheckCircle2 size={18} /> FAQ</p><h2>Spa Booking Questions</h2></div></div>
         <div className="faq-grid">
@@ -278,10 +325,6 @@ export default function Home() {
           </div>
           <iframe className="map-frame" src={site.business.googleMapEmbed} loading="lazy" referrerPolicy="no-referrer-when-downgrade" title={`${site.business.businessName} map`} />
         </div>
-      </section>
-
-      <section className="section">
-        <p className="seo-text">{allKeywords.join(" | ")}</p>
       </section>
 
       <SiteFooter />

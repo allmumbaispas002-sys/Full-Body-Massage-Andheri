@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "full-body-massage",
     "slug": "full-body-massage",
@@ -31,8 +31,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-001.jpg",
     "alt": "full body massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -42,7 +40,7 @@
       },
       {
         "question": "How can I book Full Body Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -78,8 +76,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-002.jpg",
     "alt": "thai massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -89,7 +85,7 @@
       },
       {
         "question": "How can I book Thai Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -125,8 +121,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-003.jpg",
     "alt": "deep tissue massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -136,7 +130,7 @@
       },
       {
         "question": "How can I book Deep Tissue Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -172,8 +166,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-004.jpg",
     "alt": "swedish massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -183,7 +175,7 @@
       },
       {
         "question": "How can I book Swedish Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -219,8 +211,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-005.jpg",
     "alt": "balinese massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -230,7 +220,7 @@
       },
       {
         "question": "How can I book Balinese Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -266,8 +256,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-006.jpg",
     "alt": "aromatherapy massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -277,7 +265,7 @@
       },
       {
         "question": "How can I book Aromatherapy Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -313,8 +301,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-007.jpg",
     "alt": "hot stone massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -324,7 +310,7 @@
       },
       {
         "question": "How can I book Hot Stone Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -360,8 +346,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-008.jpg",
     "alt": "foot massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -371,7 +355,7 @@
       },
       {
         "question": "How can I book Foot Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -407,8 +391,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-009.jpg",
     "alt": "oil massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -418,7 +400,7 @@
       },
       {
         "question": "How can I book Oil Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -454,8 +436,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-010.jpg",
     "alt": "couple spa spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -465,7 +445,7 @@
       },
       {
         "question": "How can I book Couple Spa?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -501,8 +481,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-011.jpg",
     "alt": "body scrub spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -512,7 +490,7 @@
       },
       {
         "question": "How can I book Body Scrub?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -548,8 +526,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-012.jpg",
     "alt": "jacuzzi spa spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -559,7 +535,7 @@
       },
       {
         "question": "How can I book Jacuzzi Spa?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -595,8 +571,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-013.jpg",
     "alt": "potli massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -606,7 +580,7 @@
       },
       {
         "question": "How can I book Potli Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -642,8 +616,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-014.jpg",
     "alt": "lomi lomi massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -653,7 +625,7 @@
       },
       {
         "question": "How can I book Lomi Lomi Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -689,8 +661,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-015.jpg",
     "alt": "ayurvedic massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -700,7 +670,7 @@
       },
       {
         "question": "How can I book Ayurvedic Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -736,8 +706,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "60 Minutes",
-    "price": "Starting from INR 1499",
     "image": "/spa-images/spa-gallery-016.jpg",
     "alt": "head massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -747,7 +715,7 @@
       },
       {
         "question": "How can I book Head Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -783,8 +751,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "75 Minutes",
-    "price": "Starting from INR 1999",
     "image": "/spa-images/spa-gallery-017.jpg",
     "alt": "back massage spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -794,7 +760,7 @@
       },
       {
         "question": "How can I book Back Massage?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   },
@@ -830,8 +796,6 @@
       "People searching for a trusted spa near me",
       "Anyone who wants a premium wellness routine"
     ],
-    "duration": "90 Minutes",
-    "price": "Starting from INR 2499",
     "image": "/spa-images/spa-gallery-018.jpg",
     "alt": "body massage spa package spa setup in Sakinaka, Andheri",
     "faqs": [
@@ -841,7 +805,7 @@
       },
       {
         "question": "How can I book Body Massage Spa Package?",
-        "answer": "You can call directly or book on WhatsApp for today's available appointment slots."
+        "answer": "You can call directly or book on WhatsApp for today\u0027s available appointment slots."
       }
     ]
   }

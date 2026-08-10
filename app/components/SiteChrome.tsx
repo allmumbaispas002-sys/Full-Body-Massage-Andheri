@@ -83,7 +83,11 @@ export function StickyCta() {
 
 export function SiteFooter() {
   return (
-    <footer className="footer" id="footer-nav">
+    <>
+      <section className="section">
+        <p className="seo-text">{allKeywords.join(" | ")}</p>
+      </section>
+      <footer className="footer" id="footer-nav">
       <div>
         <Link className="brand" href="/">
           {site.business.businessName}
@@ -120,5 +124,6 @@ export function SiteFooter() {
       <p className="footer-keywords">{allKeywords.slice(0, 28).join(" | ")}</p>
       <p className="copyright">Copyright 2026 {site.business.businessName}. All rights reserved.</p>
     </footer>
+    </>
   );
 }

@@ -46,7 +46,6 @@ export default function ServicesPage() {
               <div className="service-body">
                 <h2>{service.name}</h2>
                 <p>{service.shortDescription}</p>
-                <div className="service-meta"><span>{service.duration}</span><strong>{service.price}</strong></div>
                 <div className="cta-row" style={{ marginTop: 16 }}>
                   <Link className="btn ghost" href={`/services/${service.slug}`}>Details</Link>
                   <a className="btn secondary" href={whatsappHref(primaryWhatsapp(), `Hello, I want to book ${service.name}.`)}><WhatsAppIcon size={17} /> Book</a>
